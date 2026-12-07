@@ -1,0 +1,100 @@
+.stApp { background: #F7F8F4; }
+[data-testid="stHeader"] { background: #F7F8F4ee; }
+[data-testid="stMainBlockContainer"] { max-width: 1360px; padding: 3.9rem 3.3rem 4rem; }
+[data-testid="stSidebar"] { background: #123D32; color: #f5faf4; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+[data-testid="stSidebar"] [data-testid="stSidebarCollapseButton"] button { color: #e7f3e6; }
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+  justify-content: flex-start; background: transparent; color: #e8f3e8; border-color: transparent;
+}
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover { background: #205245; }
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] {
+  background: #B8E0B5; color: #123D32; font-weight: 700;
+}
+[data-testid="stSidebar"] [data-testid="stButton"] button p { color: inherit; }
+.brand { display: flex; gap: 12px; align-items: center; padding: 12px 0 22px; }
+.brand-icon { display: grid; place-items: center; border-radius: 12px; width: 42px; height: 42px;
+  background: #B8E0B5; color: #123D32; font-size: 23px; font-weight: 800; }
+.brand-name { font-weight: 750; letter-spacing: -.035em; font-size: 1.12rem; }
+.brand-caption { color: #b7d2c5; font-size: .72rem; }
+.hero { position: relative; overflow: hidden; border-radius: 23px; padding: 2.1rem 2.35rem;
+  background: radial-gradient(ellipse at 100% 55%, #377961 0%, transparent 54%), #123D32;
+  color: #f8fcf6; margin-bottom: .8rem; }
+.hero::after { content: ""; position: absolute; width: 330px; height: 330px; right: -80px; bottom: -215px;
+  border: 1px solid #b8e0b56b; border-radius: 50%; box-shadow: 0 0 0 24px #b8e0b525, 0 0 0 49px #b8e0b51c, 0 0 0 75px #b8e0b512;
+  pointer-events: none; }
+.hero h1 { color: #fff; padding: 0; letter-spacing: -.052em; font-size: clamp(1.9rem, 4vw, 3.2rem); }
+.hero p { color: #e0efdf; margin: .7rem 0 0; max-width: 38rem; }
+h1, h2, h3 { letter-spacing: -.035em; }
+[data-testid="stMetric"], [data-testid="stVerticalBlockBorderWrapper"] {
+  border: 1px solid #dce6da; border-radius: 16px; background: #fff; box-shadow: 0 5px 20px #153d3208;
+}
+[data-testid="stMetric"] { padding: 1rem 1.15rem; }
+[data-testid="stMetricValue"] { color: #123D32; font-weight: 750; }
+.stButton button, .stDownloadButton button, .stLinkButton a { border-radius: 10px; font-weight: 620; }
+.chip { display: inline-block; padding: .23rem .6rem; border-radius: 999px;
+  color: #123D32; background: #e4f2df; font-size: .78rem; font-weight: 700; margin: 0 .35rem .25rem 0; }
+@media (max-width: 700px) {
+  [data-testid="stMainBlockContainer"] { padding: 3.7rem 1rem 2rem; }
+  .hero { padding: 1.4rem; }
+}
+
+.st-key-resume_upload [data-testid="stFileUploaderDropzone"] {
+  background: #eef5e9;
+  border: 1px dashed #8ba991;
+  border-radius: 14px;
+  padding: 1.4rem;
+}
+.st-key-onboarding_actions [data-testid="stButton"] button {
+  min-height: 2.75rem;
+  padding-inline: 1.2rem;
+}
+
+.journey-welcome {
+  max-width: 920px;
+  padding-block: clamp(2.4rem, 8vw, 6rem);
+}
+.journey-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .55rem;
+  padding: 0;
+  margin: 0 0 1.4rem;
+  list-style: none;
+}
+.journey-steps li {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .6rem .7rem;
+  border: 1px solid #dce6da;
+  border-radius: 10px;
+  color: #123D32;
+  background: #eef5e9;
+  font-weight: 650;
+}
+.journey-steps li[aria-current="step"] {
+  background: #B8E0B5;
+  border-color: #8ba991;
+}
+.journey-steps li span {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #123D32;
+  color: #f5faf4;
+  font-size: .78rem;
+}
+@media (max-width: 600px) {
+  .journey-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+body:has(.journey-steps) [data-testid="stMain"] button[kind="primary"],
+body:has(.journey-welcome) [data-testid="stMain"] button[kind="primary"] {
+  background: #B8E0B5;
+  border-color: #8ba991;
+  color: #123D32;
+}
